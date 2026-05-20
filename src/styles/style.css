@@ -1,0 +1,165 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  color: #ffffff;
+}
+
+h1,
+h2,
+ul,
+li,
+p {
+  padding: 0;
+  margin: 0;
+}
+
+h1,
+h2 {
+  display: inline-block;
+}
+
+.container {
+  width: 1440px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.weather-forecast {
+  border: 25px solid #2b81ac;
+  background-color: #3399cc;
+  /* box-sizing: border-box; */
+  padding-top: 35px;
+}
+
+.weather-forecast__wrapper {
+  width: 1170px;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.wheather-forecast__title-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 35px;
+}
+
+.weather-forecast__title {
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.wheather-forecast__title-container i {
+  font-size: 25px;
+  line-height: 1;
+}
+
+.weather-forecast__list {
+  font-size: 0;
+  margin-bottom: 35px;
+}
+
+.weather-forecast__item {
+  list-style: none;
+  display: inline-block;
+  height: 147px;
+  outline: 2px solid #ffffff;
+  width: 25%;
+
+  transition: all 0.1s ease-in;
+}
+
+.weather-forecast__item:hover {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.inner-item {
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.inner-item > h2,
+.temperature {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.temperature {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.temperature > span {
+  margin-right: 10px;
+}
+
+.temperature > .wi {
+  font-size: 30px;
+  vertical-align: middle;
+}
+
+.weather-forecast__item:first-child {
+  width: 50%;
+  background-color: #70b8db;
+}
+
+.weather-forecast__item:nth-child(2) {
+  background-color: #33cccc;
+}
+
+.weather-forecast__item:nth-child(3) {
+  background-color: #996699;
+}
+.weather-forecast__item:nth-child(4) {
+  background-color: #c24747;
+}
+
+.weather-forecast__item:nth-child(5) {
+  background-color: #e2674a;
+}
+
+.weather-forecast__item:nth-child(6) {
+  background-color: #ffcc66;
+}
+
+.weather-forecast__item:nth-child(7) {
+  background-color: #99cc99;
+}
+
+.weather-forecast__item:nth-child(8) {
+  background-color: #669999;
+}
+
+.weather-forecast__item:nth-child(9) {
+  width: 50%;
+  background-color: #cc6699;
+}
+
+.weather-forecast__item:nth-child(10) {
+  background-color: #339966;
+}
+
+.weather-forecast__item:last-child {
+  width: 100%;
+  background-color: #666699;
+}
+
+.weather-advice {
+  font-size: 16px;
+  padding-bottom: 119px;
+}
